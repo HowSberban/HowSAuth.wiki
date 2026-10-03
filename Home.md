@@ -5,21 +5,23 @@
 ------------------------------------------------------------------------------------------
 
 > [!IMPORTANT]
-> 该插件经过一段时间的测试，但无法完全保证稳定性和安全性，如遇到问题请创建一个issue 开发者将在7个工作日内解决。(issue格式详见：[Issue规范，还没写](https://github.com/HowSberban/HowSAuth/wiki/issue))
+> 该插件经过一段时间的测试，但无法完全保证稳定性和安全性，如遇到问题请创建一个issue 开发者将在2个非工作日内解决。(issue格式详见：[Issue规范，还没写](https://github.com/HowSberban/HowSAuth/wiki/issue))
 
 ## 快速开始
 
-该插件基于PaperAPI打造，适配Paper/Folia/Canvas等多个插件端，除列出服务端外均未进行长期测试，后期跟进。
+该插件基于 PaperAPI 打造，适配 Paper/Folia/Canvas 等多个插件端，除列出服务端外均未进行长期测试，后期跟进。
 
-> [!CAUTION]
+> [!WARNING]
 >
-> 我们为Folia进行了“珍珠保留“方面的特殊适配，目前仍处于实验阶段，无法保证其能够正常工作,无法保证能够在issue申报后修复
+> 我们为Folia进行了“珍珠保留“方面的特殊适配，目前仍处于实验阶段，由于Folia珍珠无法被完全监控，所以无法保证其能够正常工作，如果遇到问题请在issue附上debug日志及环境、复现过程，我们将优先处理此类issue
 
-如需使用本插件，您需要在Releases找到最新的发行版，展开Assets 下载与您服务端版本匹配的jar文件，具体取决于HowSberban后续的更新方式，此处仅作大概描述，起占位作用。![](images/releases.png)
+如需使用本插件，您需要在 Releases 找到最新的发行版，展开 Assets 下载与您服务端版本匹配的jar文件，具体取决于 HowSberban 后续的更新方式，此处仅作大概描述。
 
-随后关闭服务端将下载的jar文件放入服务端根目录/plugins文件夹下，重启服务端即可。
+![1.1-Releases界面](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/releases.png)
 
-若遇到任何关于本插件的控制台报错，请创建一个Issue并附上日志或控制台截图，完整的信息可以帮助我们快速解决问题。
+随后关闭服务端将下载的jar文件放入服务端根目录 /plugins 文件夹下，重启服务端即可。
+
+若遇到任何关于本插件的控制台报错，请创建一个 Issue 并附上日志或控制台截图，完整的信息可以帮助我们快速解决问题。
 
 
 
