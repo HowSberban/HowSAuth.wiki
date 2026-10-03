@@ -5,7 +5,7 @@
 ------------------------------------------------------------------------------------------
 
 > [!IMPORTANT]
-> 该插件经过一段时间的测试，但无法完全保证稳定性和安全性，如遇到问题请创建一个issue 开发者将在2个非工作日内解决。(issue格式详见：[Issue规范，还没写](https://github.com/HowSberban/HowSAuth/wiki/issue))
+> 该插件经过一段时间的测试，但无法完全保证稳定性和安全性，如遇到问题请创建一个issue 开发者将在2~3个非工作日内解决。(issue格式详见：[Issue规范，还没写](https://github.com/HowSberban/HowSAuth/wiki/issue))
 
 ## 快速开始
 
