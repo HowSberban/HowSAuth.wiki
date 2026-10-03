@@ -1,6 +1,6 @@
 # HowSAuth : How Sberban Auth
 
-更安全 · 更高级 · 更傻逼 | wiki : [@Meversation](https://github.com/Meversatin) Author:[@HowSberban](https://github.com/HowSberban)
+更安全 · 更高级 · 更傻逼 | wiki : [@Meversation](https://github.com/Meversation) Author:[@HowSberban](https://github.com/HowSberban)
 
 ------------------------------------------------------------------------------------------
 
