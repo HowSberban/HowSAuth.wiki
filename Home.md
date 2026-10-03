@@ -1,6 +1,6 @@
 # HowSAuth : How Sberban Auth
 
-更安全 · 更高级 · 更便捷 | 建议搭配[Canvas](https://canvasmc.io/downloads/canvas)使用 | wiki : [@Meversation](https://github.com/Meversatin) Author:[@HowSberban](https://github.com/HowSberban)
+更安全 · 更高级 · 更便捷 | wiki : [@Meversation](https://github.com/Meversatin) Author:[@HowSberban](https://github.com/HowSberban)
 
 ------------------------------------------------------------------------------------------
 
