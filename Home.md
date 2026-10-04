@@ -15,7 +15,9 @@
 >
 > 我们为Folia进行了“珍珠保留“方面的特殊适配，目前仍处于实验阶段，由于Folia珍珠无法被完全监控，所以无法保证其能够正常工作，如果遇到问题请在issue附上debug日志及环境、复现过程，我们将优先处理此类issue
 
-如需使用本插件，您需要在 **Releases** 找到最新的发行版，展开 **Assets** 下载与您服务端版本匹配的jar文件，具体取决于 HowSberban 后续的更新方式，此处仅作大概描述。
+### 安装
+
+如需使用本插件，您需要在 **Releases** 找到最新的发行版，展开 **Assets** 下载与您服务端版本匹配的jar文件，具体取决于 HowSberban 后续的更新方式。
 
 ![1.1-Releases界面](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/releases.png)
 
@@ -28,3 +30,17 @@
 随后关闭服务端将下载的jar文件放入服务端根目录 **plugins** 文件夹下，重启服务端即可。
 
 若遇到任何关于本插件的控制台报错，请创建一个 Issue 并附上日志或控制台截图，完整的信息可以帮助我们快速解决问题。
+
+### 配置
+
+> [!WARNING]
+>
+> 如果您不清楚此配置项的作用，请勿轻易修改配置项！如果因配置不当导致的大量非原版行为，请勿在Issue中反馈！
+
+首次运行该插件后，配置文件会生成在**plugins/HowSAuth**下
+
+![1.2-配置文件](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/config.yml.png)
+
+我们对配置文件作了详细中文注释，无需查阅对照表。
+
+目前该插件内置了2种语言( zh_cn,en_us ),如果您需要让其支持更多语言，您需要自行制作一份 语言编号.properties 放入_lang_目录中
