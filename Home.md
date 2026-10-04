@@ -39,8 +39,8 @@
 
 首次运行该插件后，配置文件会生成在**plugins/HowSAuth**下
 
-![1.2-配置文件](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/config.yml.png)
+![1.2-配置](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/config.yml.png)
 
 我们对配置文件作了详细中文注释，无需查阅对照表。
 
-目前该插件内置了2种语言( zh_cn,en_us ),如果您需要让其支持更多语言，您需要自行制作一份 语言编号.properties 放入_lang_目录中
+目前该插件内置了2种语言( zh_cn,en_us ),如果您需要让其支持更多语言，您需要自行制作一份 语言编号.properties 放入*lang*目录中
