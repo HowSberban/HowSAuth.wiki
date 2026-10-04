@@ -5,14 +5,13 @@
 ------------------------------------------------------------------------------------------
 
 > [!IMPORTANT]
-> 该插件经过一段时间的测试，但无法完全保证稳定性和安全性，如遇到问题请创建一个issue 开发者将在2~3个非工作日内解决。(issue格式详见：[Issue规范，还没写](https://github.com/HowSberban/HowSAuth/wiki/issue))
+> 该插件经过一段时间的测试，但无法完全保证稳定性和安全性，如遇到问题请创建一个 issue, 开发者将在2~3个非工作日内解决。(issue 格式详见：[Issue规范，还没写](https://github.com/HowSberban/HowSAuth/wiki/issue))
 
 ## 快速开始
 
 该插件基于 PaperAPI 打造，适配 Paper/Folia/Canvas 等多个插件端，除列出服务端外均未进行长期测试，后期跟进。
 
 > [!WARNING]
->
 > 我们为Folia进行了“珍珠保留“方面的特殊适配，目前仍处于实验阶段，由于Folia珍珠无法被完全监控，所以无法保证其能够正常工作，如果遇到问题请在issue附上debug日志及环境、复现过程，我们将优先处理此类issue
 
 ### 安装
@@ -23,9 +22,8 @@
 
 由于我们依赖**PacketEvents**完成正版验证，所以您需要安装PacketEvents作为前置。
 
-- PacketEvents     必选依赖  提供正版验证与背包保护的数据包拦截
-
-- PlaceholderAPI 可选依赖 提供登录状态变量
+- `PacketEvents` 必选依赖 提供正版验证与背包保护的数据包拦截
+- `PlaceholderAPI` 可选依赖 提供登录状态变量
 
 随后关闭服务端将下载的jar文件放入服务端根目录 **plugins** 文件夹下，重启服务端即可。
 
@@ -34,13 +32,12 @@
 ### 配置
 
 > [!WARNING]
->
 > 如果您不清楚此配置项的作用，请勿轻易修改配置项！
 
-首次运行该插件后，配置文件会生成在**plugins/HowSAuth**下
+首次运行该插件后，配置文件会生成在`~/plugins/HowSAuth`下
 
 ![1.2-配置](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/config.yml.png)
 
 我们对配置文件作了详细中文注释，无需查阅对照表。
 
-目前该插件内置了2种语言( zh_cn,en_us ),如果您需要让其支持更多语言，您需要自行制作一份 语言编号.properties 放入*lang*目录中
+目前该插件内置了2种语言(`zh_cn`, `en_us`)，如果您需要让其支持更多语言，您需要自行制作一份 `语言编号.properties` 放入`lang`目录中
