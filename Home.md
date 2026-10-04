@@ -21,7 +21,7 @@
 
 ![1.1-Releases界面](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/releases.png)
 
-由于我们依赖 **PacketEvents** 完成正版验证，所以您需要安装PacketEvents作为前置。
+由于我们依赖 **PacketEvents** 完成正版验证，所以您需要安装 PacketEvents 作为前置。
 
 - [PacketEvents](https://github.com/retrooper/packetevents) 必选依赖 提供正版验证与背包保护的数据包拦截
 
