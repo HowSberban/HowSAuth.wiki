@@ -23,9 +23,9 @@
 
 由于我们依赖**PacketEvents**完成正版验证，所以您需要安装PacketEvents作为前置。
 
-- `[PacketEvents](https://github.com/retrooper/packetevents)` 必选依赖 提供正版验证与背包保护的数据包拦截
+- [PacketEvents](https://github.com/retrooper/packetevents) 必选依赖 提供正版验证与背包保护的数据包拦截
 
-- `[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)` 可选依赖 提供登录状态变量
+- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245) 可选依赖 提供登录状态变量
 
 随后关闭服务端将下载的 jar 文件放入服务端根目录 `plugins` 文件夹下，重启服务端即可。
 
