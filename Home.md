@@ -15,5 +15,17 @@
 
 受制于市面上绝大多数登录插件不提供末影珍珠恢复( Folia 特调 )，所以。。。。。没了
 
-## 目录结构
+## 目录
+
+- [快速开始](Quick-Start)
+- [配置详解](Configuration)
+  - [数据库配置](Configuration#数据库配置)
+  - [语言文件](Configuration#语言文件)
+- [玩家功能](Player-Features)
+  - [2FA 双因素认证](Player-Features#2fa-双因素认证)
+  - [无密码账户](Player-Features#无密码账户)
+- [安全机制](Security)
+- [管理员命令](Admin-Commands)
+- [开发者 API](Developer-API)
+- [常见问题](FAQ)
 
