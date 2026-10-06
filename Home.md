@@ -17,7 +17,8 @@
 
 如需使用本插件，您需要在 **Releases** 找到最新的发行版，展开 **Assets** 下载与您服务端版本匹配的jar文件。
 
-![1.1-Releases界面](https://raw.githubusercontent.com/wiki/HowSberban/HowSAuth/images/releases.png) 
+![1.1-Releases](images\releases.png)
+
 > 此图片中的版本已过期，仅作为示范
 
 由于我们依赖 **PacketEvents** 完成部分功能，所以您需要安装 PacketEvents 作为前置。
