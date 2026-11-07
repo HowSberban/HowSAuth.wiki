@@ -1,31 +1,47 @@
-# HSAuth : HowSAuth
+# HowSAuth
 
-更安全 · 更高级 · 更便捷 | wiki: [@Meversation](https://github.com/Meversatin) | Author: [@HowSberban](https://github.com/HowSberban)
+一个面向 Paper / Folia 服务端的登录插件。玩家可以用密码、正版验证或 2FA 验证码登录，未登录时不能移动、聊天、交互，也不能查看背包。
+
+作者：[HowSberban](https://github.com/HowSberban) ｜ 文档：[Meversatin](https://github.com/Meversatin)
 
 ---
 
 > [!IMPORTANT]
-> 该插件经过一段时间的测试，但无法完全保证稳定性和安全性，如遇到问题请创建一个 issue，开发者将尽力解决。(issue 格式详见：[Issue规范](https://github.com/HowSberban/HowSAuth/wiki/issue))
-> <!--TODO: 补全 Wiki-->
+> 插件已经过一段时间测试，但无法完全保证稳定和安全。遇到问题请创建 issue，并附上日志与截图，信息越完整越容易定位。issue 格式见 [Issue 规范](https://github.com/HowSberban/HowSAuth/wiki/issue)。
 
-该插件使用 PaperAPI，适配基于 Paper/Folia 的插件端，目前除列出的服务端外均未进行长期测试，后期跟进。
-<!--关于珍珠的问题应当放到珍珠的 wiki 中-->
+## 这个插件能做什么
 
-## 简介
-
-受制于市面上绝大多数登录插件不提供末影珍珠恢复( Folia 特调 )，所以。。。。。没了
+- 注册、登录、登出、改密、注销账号
+- 正版验证：正版玩家自动验证，离线账号可以升级为正版，正版账号也可以降级为离线
+- 双因素认证（TOTP）：可以用验证器 App 扫码或手动输入密钥，登录时多一道验证
+- 无密码账户：只有 2FA 或正版身份，没有密码
+- 会话保持：同一 IP 在有效期内重新进服免输密码
+- 登录失败保护：连续输错密码会被暂时踢出，计数跨连接累计
+- 登录前限制：禁止移动、转视角、聊天、执行非白名单命令、与方块或实体交互
+- 坐标保护：未登录时在主世界出生点附近等待，登录后回到退出时的位置
+- 末影珍珠恢复：退出时接管飞行中的珍珠，登录后返还
+- 登录窗口：1.21.11 及以上版本可以在进入世界前弹出图形化登录窗口
 
 ## 目录
 
-- [快速开始](Quick-Start)
-- [配置详解](Configuration)
-  - [数据库配置](Configuration#数据库配置)
-  - [语言文件](Configuration#语言文件)
-- [玩家功能](Player-Features)
-  - [2FA 双因素认证](Player-Features#2fa-双因素认证)
-  - [无密码账户](Player-Features#无密码账户)
-- [安全机制](Security)
-- [管理员命令](Admin-Commands)
-- [开发者 API](Developer-API)
-- [常见问题](FAQ)
+- [快速开始](快速开始)：安装、依赖、第一次启动
+- [配置详解](配置详解)：每个配置节的作用与取值范围
+- [玩家功能](玩家功能)：玩家会用到的命令和功能
+- [安全机制](安全机制)：未登录时被限制了哪些行为，为什么
+- [管理员命令](管理员命令)：/hsauth、/premium 等管理命令
+- [开发者 API](开发者API)：给其它插件调用的接口与事件
+- [常见问题](常见问题)
 
+## 版本与依赖
+
+- 服务端：Paper 1.21 及以上，也支持 Folia（插件标记 `folia-supported`）
+- 必需前置：[PacketEvents](https://github.com/retrooper/packetevents)（正版验证和背包保护要用）
+- 可选前置：[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245)（提供登录状态变量）
+- 登录窗口需要服务端与客户端都在 1.21.11 及以上
+
+## 文档约定
+
+- 命令写在代码块里，例如 `/login 密码`
+- 配置项写成 `节点.子节点`，例如 `login.timeout`
+- 带 `秒`、`分钟`、`毫秒` 的数值，单位都在名字里，不要自己换算
+- 标注「需要重启」的配置，改完必须重启服务端才生效
