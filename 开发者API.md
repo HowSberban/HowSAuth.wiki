@@ -126,9 +126,9 @@ public void onLogin(HSAuthLoginEvent event) {
 
 ## 限流
 
-部分 API 有内置限流，每个玩家每秒最多 10 次调用。超过的调用会直接失败，不会抛异常。
+所有会改状态的方法都带限流：每个玩家每秒最多 10 次调用。超过的调用直接返回 `false`，不会抛异常。
 
-这个限制是给高频查询用的，正常的登录、改密操作不会碰到。
+只读查询（`isAuthenticated`、`isRegistered`、`isPremium`、`getLastLocation` 等）不受限流影响。
 
 ## 版本号
 
